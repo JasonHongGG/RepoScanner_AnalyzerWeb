@@ -1,0 +1,5 @@
+{
+  "name": "Sentinel - Leak Scan Visualizer",
+  "description": "A modern security dashboard to visualize and analyze credential leaks from git repositories.",
+  "requestFramePermissions": []
+}
